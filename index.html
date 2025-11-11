@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/ico" sizes="32x32" href="icons/KsIcon.ico">
+    <link rel="icon" type="image/ico" sizes="16x16" href="icons/KsIcon.ico">
+    <link rel="shortcut icon" href="icons/KsIcon.ico">
+    <title>Личный сайт Касперского</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Личный сайт Касперского</h1>
+        <img src="img/kaspersky.svg" alt="логотип" width="100px">
+        <nav>
+            <ul>
+                <li> <a href="#about"> Введение</a></li>
+                <li> <a href="#articlesS"> Информация</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>Здравствуйте!</h2>
+            <a href="img/mem.jpg" download>
+                <img class="circle" src="img/11zon.jpg" alt="Портет Касперского" height="310px">
+            </a>
+            <p id="Quotes">
+                &copy;<q><b>Мы здесь для того, чтобы спасти мир</b></q> <cite>Касперский Е.В.</cite>
+            </p>
+            <p>
+                Меня зовут Евгений Валентинович Касперский, и я являюсь основателем и руководителем международной
+                компании "Лаборатория Касперского". Уже много лет моя деятельность связана с обеспечением информационной
+                безопасности, защитой пользователей и организаций от постоянно возникающих угроз в цифровом
+                пространстве.
+            <p>
+                Моя команда и я стремимся создать мир, свободный от вредоносных атак, вирусов и мошенничества. Мы
+                разрабатываем инновационные решения, позволяющие эффективно выявлять и предотвращать кибератаки любого
+                уровня сложности. Наша цель — сделать использование цифровых устройств безопасным и комфортным для
+                каждого жителя планеты.
+            <p>
+                Каждый день мы сталкиваемся с новыми вызовами и рисками, ведь технологии развиваются стремительно, а
+                злоумышленники становятся всё более изобретательными. Поэтому наша работа требует постоянного
+                совершенствования и внедрения новых методов защиты. Мы гордимся тем, что наши продукты помогают
+                миллионам пользователей по всему миру чувствовать себя защищёнными в сети.
+            </p>
+            <p>
+                Таким образом, моя главная задача заключается в создании надежного щита против всех видов угроз в
+                цифровой среде, будь то персональные компьютеры, мобильные устройства или корпоративные системы.
+                Благодаря нашей работе тысячи компаний продолжают успешно вести бизнес, миллионы семей спокойно
+                пользуются Интернетом, а сотни государственных структур уверенно защищают конфиденциальную информацию.
+            </p>
+            <p>
+                Именно эта ответственность вдохновляет меня двигаться вперёд и создавать новые эффективные инструменты
+                для борьбы с современными цифровыми угрозами.
+            </p>
+        </section>
+        <section id="articlesS">
+            <h2>Информация</h2>
+            <ol class="List-type" type="I">
+                <li><a href="artical1.html">Факты из жизни</a></li>
+                <li><a target="_blank" href="terms.html">Термины</a></li>
+                <li><a target="_blank" href="https://www.kaspersky.ru/">Мой антивирус </a></li>
+                <li><a target="_blank" href="table.html">Партнеры</a></li>
+                <li><a target="_blank" href="https://www.kaspersky.ru/about/press-center/gallery">Илюстрации</a></li>
+                <li><a target="_blank" href="https://careers.kaspersky.ru/">Вакансии</a></li>
+            </ol>
+            <section id="contact">
+                <h2>Обратная связь</h2>
+                <form id="contact-form" action="">
+                    <div class="form_item">
+                        <label for="topic">Тема</label>
+                        <select name="topic" id="topic" required>
+                            <option value="1">Заказать услугу</option>
+                            <option value="2">Оставить отзыв</option>
+                            <option value="3">Предложить сотруднечество</option>
+                            <option value="4">Другое</option>
+                        </select>
+                    </div>
+                    <div class="form_item">
+                        <label for="name">Имя</label><br>
+                        <input name="name" id="name" type="text" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form_item">
+                        <label for="photo">Телефон</label><br>
+                        <input name="photo" id="photo" type="tel" placeholder="Введение номер телефона" required>
+                    </div>
+                    <div class="form_item">
+                        <label for="email">Email</label><br>
+                        <input name="email" id="email" type="email" placeholder="Введите email" required>
+                    </div>
+                    <div class="form_item">
+                        <label for="comment">Текст сообщения</label><br>
+                        <textarea name="comment" id="comment" rows="5" cols="5" placeholder="Введите ваше сообщение"
+                            required></textarea><br>
+                    </div>
+                    <div class="form_item">
+                        <input type="submit">
+                    </div>
+                </form>
+            </section>
+
+    </main>
+    <footer>
+        <p>&copy; Украинский Руслан, 2025</p>
+        <p>Почта: <a href="mailto:pk@midis.ru">pk@midis.ru</a></p>
+        <p>Телефон: <a href="tel:+73512020073">8 (351) 202-00-73</a></p>
+        <p>Находишь меня здесь: <a target="_blank" href="https://vk.com/gelo__vonavi"> <img src="img/VK.svg.png"
+                    alt="Вк" height="22px"></a> <a target="_blank" href="https://t.me/Gosha2744"> <img
+                    src="img/Telegram_2019_Logo.svg" alt="Телеграм" height="22px"></a></p>
+    </footer>
+</body>
+
+</html>

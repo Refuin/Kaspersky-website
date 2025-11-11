@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 1.1em;
+    font-family: "Open Sans", serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+header {
+    background-color: #29CCB1;
+    border: solid 5px #1d1d1d;
+    text-align: center;
+}
+
+main {
+    background-color: #1d1d1d;
+}
+
+footer {
+    background-color: #1d1d1d;
+    color: #fff;
+    padding: 10px 50px;
+
+}
+
+#about {
+    background-color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+
+}
+
+#articlesS {
+    background-color: #006c54;
+    padding: 20px 40px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 2rem;
+    text-align: justify;
+    margin-bottom: 20px;
+    font-family: "PT Sans Narrow", Helvetica;
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    text-decoration: underline;
+    font-family: "Open Sans", serif;
+
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+dl {
+    font-size: 1.1rem;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 10px;
+}
+
+dt {
+    font-size: 1.8rem;
+    font-family: "Open Sans", serif;
+    text-align: center;
+    text-decoration: underline;
+    font-weight: bold;
+    padding: 20px;
+}
+
+dd {
+    font-family: "PT Sans Narrow", Helvetica;
+    text-align: left;
+}
+
+img {
+    padding: 0.1px 3px;
+}
+
+#content {
+    padding: 20px 40px;
+    background-color: #fff;
+
+}
+
+#under_the_painting {
+    font-size: 1.0rem;
+    text-align: center;
+}
+
+.List-type {
+    font-size: 19px;
+
+}
+
+.List-type a:hover {
+    color: #fff;
+}
+
+
+/* Cсылки */
+
+a {
+    color: #d52a1d;
+    text-decoration: none;
+    font-family: "PT Sans Narrow", Helvetica;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #d52a1d;
+    text-decoration: underline;
+}
+
+a:focus {
+    color: #d52a1d;
+}
+
+
+#Quotes {
+    font-size: 19px;
+}
+
+.figurine {
+    background: linear-gradient(#111, #111) padding-box,
+        linear-gradient(45deg, #29CCB1, #d52a1d) border-box;
+    border-radius: 50em;
+    border: 4px solid transparent;
+    padding: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.triangle {
+    border-top-left-radius: 120px;
+    border-top-right-radius: 120px;
+    padding: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.shape {
+    border-radius: 50% 10% 50% 10%;
+    padding: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.circle {
+    border-radius: 50%;
+    box-shadow: 5px 5px;
+    color: #1d1d1d;
+    padding: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cube {
+    border-radius: 10%;
+    padding: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Таблицы */
+
+.partner_header {
+    background-color: #fff;
+    text-align: center;
+    border: none;
+    padding: 10px 10px;
+}
+
+.partner_header h1{
+    font-size: 2.5rem;
+    color: #1d1d1d;
+}
+
+nav a {
+    color: #29CCB1;
+}
+
+.frames {
+    text-align: center;
+    border-collapse: collapse;
+    padding: 10px;
+    display: block;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.frames td {
+    font-family: "Open Sans", serif;
+    padding: 35px 20px;
+}
+
+.frames th {
+    background-color: #29CCB1;
+    color: #f2fbf9;
+    padding: 35px 20px;
+}
+
+.frames caption {
+    padding: 35px 20px;
+}
+
+.frames a {
+    color: #29CCB1;
+}
+
+/* Обратная связь */
+
+label {
+    font-size: 0.9rem;
+    font-family: "Open Sans", serif;
+}
+
+#contact-form {
+    background-color: #ffffff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    width: 320px;
+    margin: 40px auto;
+    border-radius: 10px;
+    padding: 40px;
+}
+
+#contact-form select {
+    background-color: #f1f9ff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 5px 10px;
+    border: 2px solid rgb(41, 204, 177);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 325px;
+}
+
+#contact-form input[type="text"] {
+    background-color: #f1f9ff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 5px 10px;
+    border: 2px solid rgb(41, 204, 177);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 300px;
+    height: 20px;
+}
+
+#photo {
+    background-color: #f1f9ff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 5px 10px;
+    border: 2px solid rgb(41, 204, 177);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 300px;
+    height: 20px;
+}
+
+#email {
+    background-color: #f1f9ff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 5px 10px;
+    border: 2px solid rgb(41, 204, 177);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 300px;
+    height: 20px;
+}
+
+/* Сообщения */
+
+#contact-form textarea {
+    background-color: #f1f9ff;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    padding: 5px 10px;
+    border: 2px solid rgb(41, 204, 177);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 300px;
+}
+
+/* Кнопка отправки */
+
+#contact-form input[type="submit"] {
+    background-color: #d52a1d;
+    font-size: medium;
+    font-family: "PT Sans Narrow", Helvetica;
+    color: #ffffff;
+    border: 2px solid rgb(41, 204, 177);
+    border-radius: 10px;
+    width: 330px;
+    height: 40px;
+}
+
+#contact-form input[type=submit]:hover {
+    background-color: #29CCB1;
+    font-size: medium;
+    border: #d52a1d 2px solid;
+}
